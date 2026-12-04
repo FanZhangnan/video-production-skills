@@ -1,0 +1,113 @@
+{
+  "duration": 84,
+  "sourceInPointsVerified": false,
+  "scenes": [
+    { "id": "hook", "start": 0, "duration": 8.0 },
+    { "id": "setup", "start": 8.0, "duration": 15.0 },
+    { "id": "fail", "start": 23.0, "duration": 12.0 },
+    { "id": "strategy", "start": 35.0, "duration": 33.0 },
+    { "id": "payoff", "start": 68.0, "duration": 16.0 }
+  ],
+  "shots": [
+    {
+      "id": "hook-conflict",
+      "scene": "hook",
+      "start": 0,
+      "duration": 8.0,
+      "src": "assets/footage/fail-run.mp4",
+      "mediaStart": 0.0,
+      "framing": { "scale": 1.06, "x": 0, "y": -14 }
+    },
+    {
+      "id": "setup-world",
+      "scene": "setup",
+      "start": 8.0,
+      "duration": 15.0,
+      "src": "assets/footage/main-success.mp4",
+      "mediaStart": 0.2,
+      "framing": { "scale": 1.04, "x": 0, "y": -16 }
+    },
+    {
+      "id": "fail-demo",
+      "scene": "fail",
+      "start": 23.0,
+      "duration": 11.6,
+      "src": "assets/footage/fail-run.mp4",
+      "mediaStart": 0.5,
+      "framing": { "scale": 1.05, "x": 0, "y": -14 },
+      "label": "另局反面示例"
+    },
+    {
+      "id": "fail-freeze",
+      "scene": "fail",
+      "start": 34.6,
+      "duration": 0.4,
+      "src": "assets/footage/fail-freeze.png",
+      "kind": "image",
+      "fromShot": "fail-demo",
+      "framing": { "scale": 1.05, "x": 0, "y": -14 }
+    },
+    {
+      "id": "strategy-mobile-dual",
+      "scene": "strategy",
+      "start": 35.0,
+      "duration": 8.0,
+      "src": "assets/footage/main-success.mp4",
+      "mediaStart": 10.0,
+      "framing": { "scale": 0.90, "x": -245, "y": -18 },
+      "mobileInset": {
+        "src": "assets/footage/mobile-showcase.mp4",
+        "mediaStart": 0.2,
+        "caption": "手机端 · 单指实机操作演示"
+      }
+    },
+    {
+      "id": "strategy-core",
+      "scene": "strategy",
+      "start": 43.0,
+      "duration": 25.0,
+      "src": "assets/footage/main-success.mp4",
+      "mediaStart": 18.0,
+      "framing": { "scale": 1.04, "x": 0, "y": -16 },
+      "protected": true
+    },
+    {
+      "id": "payoff-result",
+      "scene": "payoff",
+      "start": 68.0,
+      "duration": 4.0,
+      "src": "assets/footage/main-success.mp4",
+      "mediaStart": 43.0,
+      "framing": { "scale": 1.04, "x": 200, "y": -16 }
+    },
+    {
+      "id": "payoff-hold",
+      "scene": "payoff",
+      "start": 72.0,
+      "duration": 12.0,
+      "src": "assets/footage/result-still.png",
+      "kind": "image",
+      "fromShot": "payoff-result",
+      "framing": { "scale": 1.04, "x": 200, "y": -16 }
+    }
+  ],
+  "voiceStarts": [0.15, 8.2, 23.3, 35.3, 52.0, 68.5],
+  "musicGain": 0.95,
+  "musicEnvelope": [
+    { "t": 0, "v": 0.95 },
+    { "t": 33.4, "v": 0.95 },
+    { "t": 33.8, "v": 0.45 },
+    { "t": 35.0, "v": 0.98 },
+    { "t": 82.2, "v": 0.98 },
+    { "t": 84.0, "v": 0 }
+  ],
+  "drumsEnvelope": [
+    { "t": 0, "v": 0.95 },
+    { "t": 33.4, "v": 0.95 },
+    { "t": 33.7, "v": 0 },
+    { "t": 35.0, "v": 1.0 },
+    { "t": 82.2, "v": 1.0 },
+    { "t": 84.0, "v": 0 }
+  ],
+  "extras": []
+}
