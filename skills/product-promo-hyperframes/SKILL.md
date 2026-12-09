@@ -24,6 +24,7 @@ Build commercial-grade `1080p @ 30fps` Chinese product launch films (16:9 landsc
 - [references/motion-recipes.md](./references/motion-recipes.md) — 9 大 `frame.` 级高级动效代码配方（按钮形变、Bento 重排、液态玻璃、斜切对比、光圈穿屏、满屏拉远显真机、跨设备拖拽、环形进度对勾、无缝循环）
 - [references/subagents.md](./references/subagents.md) — `copy-director`（文案总监）与 `logo-animator`（品牌动态 Logo 设计师）Subagent 定义与编排
 - [references/hyperframes-promo-checklist.md](./references/hyperframes-promo-checklist.md) — 反 PPT 铁律与 0 报错 HyperFrames 合规清单
+- [references/horizontal-to-vertical-and-series-covers.md](./references/horizontal-to-vertical-and-series-covers.md) — 横转竖 `1080×1920` 五段式安全区重构、系列化封面（GPT Image 2.6 + Logo + 创作者头像）、6~8 帧开头封面封装与 iCloud 防隐藏交付铁律
 
 ---
 
