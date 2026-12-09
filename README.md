@@ -99,6 +99,8 @@ video-production-skills/
     │       ├── fetch_app_logos.py
     │       ├── make_blurred_backdrop.py
     │       └── synth_promo_audio.py
+    │   └── templates/
+    │       └── feishu-delivery-template.md
     └── product-promo-video/
         ├── SKILL.md
         ├── references/
